@@ -1,0 +1,117 @@
+            header{   
+                background-color: #F5DEB3;
+                width: 100%;
+                height: 200px
+            
+            }
+             
+            table{
+                border: 4px solid #6F4E37;
+            }
+            
+            footer{
+                background-color: #D2B48C;
+                width: 100%;
+                height: 200px;
+            }
+
+            body{
+                background-color: #8A9A5B;
+            }
+
+            .same-size{
+                width: 300px;
+                height: 200px;
+            }
+
+            #cel1{
+                background-color: #C4A484;
+                color: #F9F6EE;
+                text-align: center;
+            }
+
+            #cel2{
+                background-color: #90EE90;
+            }
+
+            #cel3{
+                background-color: #834333;
+                color: #EDEADE;
+                text-align: center;
+            }
+
+            #cel4{
+                background-color: #40E0D0;
+            }
+
+            #cel5{
+                background-color: #DAA06D;
+                color: #FFFFFF;
+                text-align: center;
+            }
+
+            #cel6{
+                background-color: #ECFFDC;
+            }
+
+
+            #cel7{
+                background-color: #80461B;
+                color: #FAF9F6;
+                text-align: center;
+            }
+
+            #cel8{
+                background-color: #96DED1;
+            }
+
+            #cel9{
+                background-color: #C19A6B;
+                color: #FCF5E5;
+                text-align: center;
+            }
+
+            #cel10{
+                background-color: #40B5AD;
+            }
+
+            #cel11{
+                background-color: #7B3F00;
+                color: #FFF5EE;
+                text-align: center;
+            }
+
+            #cel12{
+                background-color: #5F9EA0;
+            }
+
+            #cel13{
+                background-color: #C2B280;
+                color: #F5F5DC;
+                text-align: center;
+            }
+
+            #cel14{
+                background-color: #9FE2BF;
+            }
+
+            #cel15{
+                background-color: #6F4E37;
+                color: #E2DFD2;
+                text-align: center;
+            }
+
+            #cel16{
+                background-color: #088F8F;
+            }
+
+
+
+
+
+
+
+
+
+
+
